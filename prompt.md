@@ -1,0 +1,2 @@
+- i want to implement nexus repo in my organization. Present I need to do research on that. I have no idea about it. Can you please treat me as complete beginner and cover all the topics with clear explanations in such a way i can be an expert related to nexus. over maximum use cases of it.
+- for cache repos, when they are used? can you explain with an example which I can also test. Also what is the option to check whther the source cached from is legitimate or not? Any code sign kind of approach to validate?
